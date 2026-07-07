@@ -13,7 +13,7 @@ const projects = [
     tags: ['Web Design', 'Development'],
     image: florishineCard,
     slug: 'florishine-international',
-    url: 'https://florishineinternational.com',
+    url: 'https://florishine.com/',
   },
   {
     title: 'Sartaj Glass Works',
