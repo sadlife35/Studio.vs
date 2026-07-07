@@ -24,6 +24,22 @@ import aeth5 from '../assets/aetherfield_interface.png';
 import aeth6 from '../assets/aetherfield_footer.png';
 import project3 from '../assets/project2.png';
 
+// Florishine International showcase images
+import flori1 from '../assets/florishine_hero.png';
+import flori2 from '../assets/florishine_products.png';
+import flori3 from '../assets/florishine_story.png';
+import flori4 from '../assets/florishine_workmanship.png';
+import flori5 from '../assets/florishine_testimonials.png';
+import flori6 from '../assets/florishine_presence.png';
+import flori7 from '../assets/florishine_reachout.png';
+
+// Sartaj Glass Works showcase images
+import s1 from '../assets/sartaj_hero.png';
+import s2 from '../assets/sartaj_craft.png';
+import s3 from '../assets/sartaj_services.png';
+import s4 from '../assets/sartaj_whyus.png';
+import s5 from '../assets/sartaj_clients.png';
+
 // Project data with detail info
 const projectDetails = {
   'automobile-glass-inventory': {
@@ -81,6 +97,58 @@ const projectDetails = {
       { src: aeth4, caption: 'Mobile View — Pixel-perfect on all screen sizes' },
       { src: aeth5, caption: 'Interactive Demos — Showcasing complex solutions simply' },
       { src: aeth6, caption: 'Footer Section — Clean navigation columns and copyright details' },
+    ],
+  },
+  'florishine-international': {
+    title: 'Florishine International',
+    subtitle: 'Global Leaders in Premium Leather Trade',
+    category: 'Web Design & Development',
+    role: 'Design & Development',
+    year: '2026',
+    duration: '1 Week',
+    tech: ['HTML', 'CSS', 'JavaScript'],
+    overview: 'A premium corporate website built for Florishine International Private Limited — a leather manufacturing and export company based in Pernambut, Tamil Nadu, connecting India\'s manufacturing strength with global demand for finished leather goods.',
+    challenge: 'Florishine needed a professional digital presence that could communicate their manufacturing capabilities, showcase five distinct product lines, and build trust with international buyers across Italy, the UK, Nigeria, and domestic India.',
+    solution: 'We designed and developed a polished, content-rich corporate site featuring immersive hero visuals, a detailed workmanship pipeline (Import → Grade → Cut → Stitch → Finish), product showcases with category filtering, and client testimonials — all built with clean HTML, CSS, and JavaScript for maximum performance.',
+    results: [
+      { metric: '5', label: 'Product Lines' },
+      { metric: '4+', label: 'Export Markets' },
+      { metric: '100%', label: 'Mobile Optimized' },
+      { metric: '<1s', label: 'Load Time' },
+    ],
+    images: [
+      { src: flori1, caption: 'Hero Section — Bold leather trade positioning with immersive warehouse imagery' },
+      { src: flori4, caption: 'Workmanship — Five-stage process from European import to finished product' },
+      { src: flori2, caption: 'Product Showcase — Industrial gloves, keychains, wallets and more' },
+      { src: flori3, caption: 'Brand Story — Company heritage and global market positioning' },
+      { src: flori6, caption: 'Global Presence — Two continents, one craft: Pernambut, India and Venice, Italy' },
+      { src: flori5, caption: 'Client Voices — Testimonials from international partners and buyers' },
+      { src: flori7, caption: 'Reach Out — Contact and inquiry section for global partnerships' },
+    ],
+  },
+  'sartaj-glass-works': {
+    title: 'Sartaj Glass Works',
+    subtitle: 'Premium Automobile & Architectural Glass Solutions',
+    category: 'Web Design & Development',
+    role: 'Design & Development',
+    year: '2026',
+    duration: '2 Weeks',
+    tech: ['HTML', 'CSS', 'JavaScript', 'GSAP'],
+    overview: 'A premium corporate portfolio and digital catalog for Sartaj Glass Works, illustrating industry-leading standards in automobile glass fabrication, tempered architectural glazing, and custom manufacturing pipelines.',
+    challenge: 'Sartaj Glass Works needed a modern web showcase to present certified safety glass specifications, catalog inventories for regional distributor partnerships, and capture wholesale orders.',
+    solution: 'We engineered a smooth, high-fidelity gallery layout with clean typography, detailed industrial process animations (Cutting → Grinding → Washing → Tempering → Safety Test), and custom RFQ dealer forms.',
+    results: [
+      { metric: '3.2x', label: 'Dealer Enquiries' },
+      { metric: '150+', label: 'Glass Specs Cataloged' },
+      { metric: '99', label: 'Performance Score' },
+      { metric: 'Global', label: 'Standards Certified' },
+    ],
+    images: [
+      { src: s1, caption: 'Home Hero — Bold glass trade positioning and manufacturing overheads' },
+      { src: s2, caption: 'Fabrication Pipeline — Cutting, grinding, and tempering process details' },
+      { src: s3, caption: 'Services Overview — Wholesale distribution logistics and customized supply support' },
+      { src: s4, caption: 'Quality & Legacy — Why industry leaders choose Sartaj safety standards' },
+      { src: s5, caption: 'Global Partners — OEM dealership map and verified client credentials' },
     ],
   },
 };

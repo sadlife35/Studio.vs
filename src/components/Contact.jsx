@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Mail, MessageSquare, MapPin } from 'lucide-react';
+import { Mail, MapPin } from 'lucide-react';
 
 const ConsultationForm = () => {
   const [step, setStep] = useState(1);
@@ -380,7 +380,7 @@ const Contact = () => {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
               {/* Email */}
               <a
-                href="mailto:hello@studio.vs"
+                href="mailto:hello.studio.vs@gmail.com"
                 className="hoverable"
                 data-cursor="write"
                 style={{
@@ -416,51 +416,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <div style={{ fontFamily: 'var(--font-sans)', fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--dim)', marginBottom: '2px' }}>Email</div>
-                  <div style={{ fontFamily: 'var(--font-sans)', fontSize: '14px', fontWeight: 500, color: 'var(--fg)' }}>hello@studio.vs</div>
-                </div>
-              </a>
-
-              {/* WhatsApp */}
-              <a
-                href="https://wa.me/#"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hoverable"
-                data-cursor="chat"
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '16px',
-                  padding: '20px',
-                  background: 'var(--surface)',
-                  border: '1px solid var(--border)',
-                  borderRadius: '6px',
-                  transition: 'border-color 0.3s, transform 0.3s',
-                }}
-                onMouseEnter={e => {
-                  e.currentTarget.style.borderColor = 'var(--fg)';
-                  e.currentTarget.style.transform = 'translateY(-2px)';
-                }}
-                onMouseLeave={e => {
-                  e.currentTarget.style.borderColor = 'var(--border)';
-                  e.currentTarget.style.transform = 'translateY(0)';
-                }}
-              >
-                <div style={{
-                  width: '36px',
-                  height: '36px',
-                  borderRadius: '50%',
-                  background: 'var(--surface)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  color: 'var(--fg)',
-                }}>
-                  <MessageSquare size={16} />
-                </div>
-                <div>
-                  <div style={{ fontFamily: 'var(--font-sans)', fontSize: '10px', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--dim)', marginBottom: '2px' }}>WhatsApp</div>
-                  <div style={{ fontFamily: 'var(--font-sans)', fontSize: '14px', fontWeight: 500, color: 'var(--fg)' }}>+91 98765 43210</div>
+                  <div style={{ fontFamily: 'var(--font-sans)', fontSize: '14px', fontWeight: 500, color: 'var(--fg)' }}>hello.studio.vs@gmail.com</div>
                 </div>
               </a>
 

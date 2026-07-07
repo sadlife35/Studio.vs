@@ -14,6 +14,8 @@ import ProjectDetail from './components/ProjectDetail';
 import AnimatedBackground from './components/AnimatedBackground';
 import Testimonials from './components/Testimonials';
 import MarqueeStrip from './components/MarqueeStrip';
+import ProjectNetwork from './components/ProjectNetwork';
+
 
 function App() {
   const [isHovering, setIsHovering] = useState(false);
@@ -23,6 +25,7 @@ function App() {
   const [loading, setLoading] = useState(true);
   const [loadProgress, setLoadProgress] = useState(0);
   const [activeProject, setActiveProject] = useState(null);
+  const [isNetworkOpen, setIsNetworkOpen] = useState(false);
   const lenisRef = useRef(null);
 
   const { scrollYProgress } = useScroll();
@@ -96,12 +99,12 @@ function App() {
 
   useEffect(() => {
     if (!lenisRef.current) return;
-    if (activeProject) {
+    if (activeProject || isNetworkOpen) {
       lenisRef.current.stop();
     } else {
       lenisRef.current.start();
     }
-  }, [activeProject]);
+  }, [activeProject, isNetworkOpen]);
 
   return (
     <>
@@ -232,7 +235,7 @@ function App() {
             <Services />
             <MarqueeStrip />
             <WhyChooseUs />
-            <Portfolio onProjectClick={setActiveProject} />
+            <Portfolio onProjectClick={setActiveProject} onExploreNetwork={() => setIsNetworkOpen(true)} />
             <Testimonials />
             <MarqueeStrip reverse />
             <Process />
@@ -253,6 +256,13 @@ function App() {
           />
         )}
       </AnimatePresence>
+
+      {/* ── Project Network Overlay ── */}
+      <ProjectNetwork 
+        isOpen={isNetworkOpen} 
+        onClose={() => setIsNetworkOpen(false)} 
+        onProjectClick={setActiveProject} 
+      />
     </>
   );
 }

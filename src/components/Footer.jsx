@@ -146,7 +146,7 @@ const Footer = () => {
               }}>Pages</div>
               {[
                 { label: 'What We Do', href: '#services' },
-                { label: 'Why Choose Us', href: '#why-choose-us' },
+                        { label: 'Why Choose Us', href: '#why-choose-us' },
                 { label: 'Featured Work', href: '#work' },
                 { label: 'Process', href: '#process' },
                 { label: 'About Us', href: '#about' },
@@ -215,7 +215,7 @@ const Footer = () => {
                 marginBottom: '20px',
               }}>Inquiries</div>
               <a
-                href="mailto:hello@studio.vs"
+                href="mailto:hello.studio.vs@gmail.com"
                 className="hover-line hoverable"
                 style={{
                   display: 'block',
@@ -228,7 +228,7 @@ const Footer = () => {
                 onMouseEnter={e => e.target.style.color = 'var(--fg)'}
                 onMouseLeave={e => e.target.style.color = 'var(--muted)'}
               >
-                hello@studio.vs
+                hello.studio.vs@gmail.com
               </a>
             </div>
           </div>
@@ -274,6 +274,7 @@ const Footer = () => {
           </a>
         </div>
       </div>
+
     </footer>
   );
 };
