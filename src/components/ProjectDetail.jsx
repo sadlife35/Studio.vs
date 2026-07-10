@@ -42,8 +42,8 @@ import s5 from '../assets/sartaj_clients.png';
 
 // Project data with detail info
 const projectDetails = {
-  'automobile-glass-inventory': {
-    title: 'Abi Sofa Works',
+  'solea': {
+    title: 'Solea',
     subtitle: 'Bespoke Sofa Restoration & Premium Re-Upholstery',
     category: 'Web Design & E-Commerce',
     role: 'Design & Development',
@@ -73,8 +73,8 @@ const projectDetails = {
       { src: j11, caption: 'Footer Section — Clean typography and navigation anchors' },
     ],
   },
-  'business-website': {
-    title: 'Aetherfield',
+  'foundry-studio': {
+    title: 'Foundry Studio',
     subtitle: 'Corporate Web Presence & Inbound Lead Generation',
     category: 'Web Design & Dev',
     role: 'Design & Development',
@@ -105,11 +105,11 @@ const projectDetails = {
     category: 'Web Design & Development',
     role: 'Design & Development',
     year: '2026',
-    duration: '1 Week',
+    duration: '7 Days',
     tech: ['HTML', 'CSS', 'JavaScript'],
     overview: 'A premium corporate website built for Florishine International Private Limited — a leather manufacturing and export company based in Pernambut, Tamil Nadu, connecting India\'s manufacturing strength with global demand for finished leather goods.',
-    challenge: 'Florishine needed a professional digital presence that could communicate their manufacturing capabilities, showcase five distinct product lines, and build trust with international buyers across Italy, the UK, Nigeria, and domestic India.',
-    solution: 'We designed and developed a polished, content-rich corporate site featuring immersive hero visuals, a detailed workmanship pipeline (Import → Grade → Cut → Stitch → Finish), product showcases with category filtering, and client testimonials — all built with clean HTML, CSS, and JavaScript for maximum performance.',
+    challenge: 'Needed a premium online presence for global buyers.',
+    solution: 'Corporate website with premium branding.',
     results: [
       { metric: '5', label: 'Product Lines' },
       { metric: '4+', label: 'Export Markets' },
@@ -158,6 +158,10 @@ const ProjectDetail = ({ projectId, onClose }) => {
   const [lightboxImage, setLightboxImage] = useState(null);
 
   useEffect(() => {
+    if (!project) {
+      onClose();
+      return;
+    }
     // Lock body scroll when detail is open
     document.body.style.overflow = 'hidden';
     
@@ -297,7 +301,7 @@ const ProjectDetail = ({ projectId, onClose }) => {
           }}>
             {[
               { label: 'Role', value: project.role },
-              { label: 'Duration', value: project.duration },
+              { label: 'Timeline', value: project.duration },
               { label: 'Year', value: project.year },
               { label: 'Category', value: project.category },
             ].map((item, i) => (
@@ -399,75 +403,6 @@ const ProjectDetail = ({ projectId, onClose }) => {
         </div>
       </div>
 
-      {/* Image Gallery */}
-      <div style={{
-        padding: '0 clamp(24px, 5vw, 48px)',
-        maxWidth: '1400px',
-        margin: '0 auto',
-      }}>
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          style={{ marginBottom: '24px' }}
-        >
-          <span style={{
-            fontFamily: 'var(--font-sans)',
-            fontSize: '10px',
-            fontWeight: 500,
-            letterSpacing: '0.4em',
-            textTransform: 'uppercase',
-            color: 'var(--muted)',
-          }}>Visual Showcase</span>
-        </motion.div>
-        <div style={{ width: '100%', height: '1px', background: 'var(--border)', marginBottom: '48px' }} />
-
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
-          {project.images.map((img, idx) => (
-            <motion.div
-              key={idx}
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ delay: idx * 0.1, duration: 0.8 }}
-              viewport={{ once: true, margin: '-80px' }}
-            >
-              <div 
-                className="img-reveal hoverable" 
-                onClick={() => setLightboxImage(img)}
-                data-cursor="zoom"
-                style={{
-                  borderRadius: '8px',
-                  overflow: 'hidden',
-                  border: '1px solid var(--border)',
-                  cursor: 'zoom-in',
-                }}
-              >
-                <img
-                  src={img.src}
-                  alt={img.caption}
-                  style={{
-                    width: '100%',
-                    height: 'auto',
-                    display: 'block',
-                  }}
-                />
-              </div>
-              <p style={{
-                fontFamily: 'var(--font-sans)',
-                fontSize: '12px',
-                color: 'var(--dim)',
-                marginTop: '16px',
-                paddingLeft: '4px',
-              }}>
-                <span style={{ color: 'var(--muted)' }}>0{idx + 1}</span>
-                {' — '}
-                {img.caption}
-              </p>
-            </motion.div>
-          ))}
-        </div>
-      </div>
 
       {/* Results */}
       <div style={{
@@ -565,76 +500,7 @@ const ProjectDetail = ({ projectId, onClose }) => {
         </button>
       </div>
 
-      {/* Lightbox Modal */}
-      <AnimatePresence>
-        {lightboxImage && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            onClick={() => setLightboxImage(null)}
-            style={{
-              position: 'fixed',
-              inset: 0,
-              zIndex: 300,
-              background: 'rgba(15,14,14,0.92)',
-              backdropFilter: 'blur(20px)',
-              display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              justifyContent: 'center',
-              padding: '24px',
-              cursor: 'zoom-out',
-            }}
-          >
-            {/* Close instruction */}
-            <div style={{
-              position: 'absolute',
-              top: '24px',
-              right: '24px',
-              fontFamily: 'var(--font-sans)',
-              fontSize: '10px',
-              fontWeight: 500,
-              letterSpacing: '0.2em',
-              textTransform: 'uppercase',
-              color: 'rgba(255, 255, 255, 0.5)',
-            }}>
-              Click anywhere to close
-            </div>
 
-            <motion.img
-              initial={{ scale: 0.95, y: 10 }}
-              animate={{ scale: 1, y: 0 }}
-              exit={{ scale: 0.95, y: 10 }}
-              transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-              src={lightboxImage.src}
-              alt={lightboxImage.caption}
-              style={{
-                maxWidth: '90%',
-                maxHeight: '80vh',
-                objectFit: 'contain',
-                borderRadius: '4px',
-                boxShadow: '0 20px 50px rgba(0,0,0,0.5)',
-              }}
-            />
-            
-            {lightboxImage.caption && (
-              <p style={{
-                fontFamily: 'var(--font-sans)',
-                fontSize: '13px',
-                color: '#fff',
-                marginTop: '20px',
-                textAlign: 'center',
-                maxWidth: '600px',
-                lineHeight: 1.5,
-                opacity: 0.8,
-              }}>
-                {lightboxImage.caption}
-              </p>
-            )}
-          </motion.div>
-        )}
-      </AnimatePresence>
     </motion.div>
   );
 };

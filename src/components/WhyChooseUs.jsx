@@ -2,14 +2,10 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 const reasons = [
-  { title: 'Custom-built solutions', desc: 'Software built specifically for your workflow, with no unnecessary bloat or licensing fees.' },
-  { title: 'Fast communication and support', desc: 'Direct, responsive collaboration. No middlemen or ticketing systems to slow you down.' },
-  { title: 'Modern technology stack', desc: 'High-performance, secure, and scalable frameworks that stand the test of time.' },
-  { title: 'AI-first approach', desc: 'Intelligent automation engineered to eliminate manual drag and supercharge efficiency.' },
-  { title: 'Scalable systems built for growth', desc: 'Architectures designed to grow seamlessly alongside your operations and customer base.' },
-  { title: 'Direct access to the founders', desc: 'Work directly with the technical creators who are personally invested in your project.' },
-  { title: '100% Code Ownership', desc: 'No vendor lock-in or subscription traps. You own the complete source code and system assets.' },
-  { title: 'Reliable Post-Launch Support', desc: 'We provide active monitoring, technical updates, and immediate troubleshooting post-deployment.' },
+  { title: 'Business-first Solutions', desc: 'We solve operational problems, not just design interfaces.' },
+  { title: 'Modern Technology', desc: 'Scalable software built with modern frameworks and AI.' },
+  { title: 'Direct Founder Collaboration', desc: 'Work directly with the people designing and building your project.' },
+  { title: 'Long-Term Partnership', desc: 'Launch is just the beginning—we continue supporting your growth.' },
 ];
 
 const WhyChooseUs = () => {

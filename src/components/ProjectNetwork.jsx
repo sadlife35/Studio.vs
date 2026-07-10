@@ -3,14 +3,14 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X, ExternalLink } from 'lucide-react';
 
 // Import images for the Album cover cards
-import imgAbiSofa from '../assets/joshwa_actual_1.png';
-import imgAetherfield from '../assets/aetherfield_hero.png';
 import imgFlorishine from '../assets/florishine_hero.png';
 import imgSartaj from '../assets/sartaj_hero.png';
+import imgSolea from '../assets/Solea.png';
+import imgFoundry from '../assets/foundry_642x401.png';
 
 const PROJECTS = [
-  { id: 'abi-sofa', label: 'Abi Sofa Works', slug: 'automobile-glass-inventory', category: 'Web Design · E-Commerce', year: '2025', image: imgAbiSofa },
-  { id: 'aetherfield', label: 'Aetherfield', slug: 'business-website', category: 'Web Design · Development', year: '2025', image: imgAetherfield },
+  { id: 'solea', label: 'Solea', slug: 'solea', category: 'Skincare & Wellness', year: '2026', image: imgSolea },
+  { id: 'foundry-studio', label: 'Foundry Studio', slug: 'foundry-studio', category: 'Web Design · Development', year: '2026', image: imgFoundry },
   { id: 'florishine', label: 'Florishine Intl.', slug: 'florishine-international', category: 'Web Design · Development', year: '2026', image: imgFlorishine },
   { id: 'sartaj', label: 'Sartaj Glass Works', slug: 'sartaj-glass-works', category: 'Web Design · Development', year: '2026', image: imgSartaj },
 ];
